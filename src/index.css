@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top, #111, hsl(0, 0%, 0%));
+  color: #fff;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-wrapper {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.main-1 {
+  width: 360px;
+  padding: 32px;
+  background: linear-gradient(180deg, #1c1c1c, #121212);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.main-1 h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.main-1 form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.main-1 input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background-color: #0d0d0d;
+  color: #fff;
+}
+
+.main-1 input::placeholder {
+  color: #777;
+}
+
+.main-1 input:focus {
+  outline: none;
+  border-color: #ffcb05;
+  box-shadow: 0 0 0 3px rgba(255, 203, 5, 0.2);
+}
+
+.main-1 button {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ffcb05, #ffb703);
+  color: #000;
+}
+
+.main-1 button:hover {
+  box-shadow: 0 8px 20px rgba(255, 203, 5, 0.4);
+}
+
+/* ===== CARD 2 : RESULT ===== */
+/* ===== CARD 2 : RESULT ===== */
+.show {
+  width: 320px;
+  min-height: 295px;
+  padding: 32px;
+  background: linear-gradient(180deg, #161616, #0f0f0f);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Empty state */
+.show .placeholder {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Label */
+.show .label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #888;
+}
+
+/* Big number */
+.show .rate {
+  font-size: 32px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Highlight target currency */
+.show .rate.highlight {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffcb05;
+}
+
+/* Equals sign */
+.show .equals {
+  font-size: 20px;
+  color: #555;
+}
+
+
+.show h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.show .value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffcb05;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+  .app-wrapper {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
